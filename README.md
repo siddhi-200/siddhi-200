@@ -34,6 +34,14 @@ Full-Stack Web Developer building modern, responsive web applications with **Rea
 
 ---
 
-## 📊 GitHub Stats
+## 🧩 What I Build
 
-![Siddhishree's GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhi-200&show_icons=true&theme=tokyonight&hide_border=true)
+```mermaid
+flowchart LR
+    Frontend["Frontend\nReact · Next.js · TypeScript\nTailwind CSS · Redux"] --> API["API & Server Logic\nNode.js · Express · Next.js Actions\nREST · Webhooks · Scraping"]
+    API --> Data["Data & Auth\nMongoDB · Mongoose\nAppwrite · Clerk"]
+```
+
+- **Full-Stack Web Apps:** End-to-end applications from responsive UI components to database modeling and server actions.
+- **Authentication & Media:** Secure user onboarding, session management, and cloud file/image uploads.
+- **Automation & Data Pipelines:** Scheduled background jobs, HTML scraping, and automated email notifications.
